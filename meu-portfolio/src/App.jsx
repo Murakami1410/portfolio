@@ -12,7 +12,9 @@ export default function App() {
   const { dotRef, ringRef } = useCursor()
 
   return (
-    <>
+    // ── DIV GLOBAL COM CORES E TRANSIÇÃO ──
+    <div className="bg-[#e3e1db] dark:bg-[#2c2c2c] text-[#2c2c2c] dark:text-[#e3e1db] min-h-screen transition-colors duration-500">
+      
       {/* Cursor */}
       <div className="cur-dot"  ref={dotRef}  />
       <div className="cur-ring" ref={ringRef} />
@@ -30,6 +32,7 @@ export default function App() {
         <Skills />
         <Contact />
       </main>
-    </>
+      
+    </div>
   )
 }

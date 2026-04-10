@@ -39,11 +39,11 @@ export default function Projects() {
   })
   
   // O texto some MUITO RÁPIDO: vai de 1 (visível) para 0 (invisível) nos primeiros 10% da seção
-  const textOpacity = useTransform(scrollYProgress, [0, 0.1], [1, 0])
+  const textOpacity = useTransform(scrollYProgress, [0, 0.4], [1, 0])
 
   return (
     <>
-      <GoldDivider symbol="✦" />
+   
 
       {/* ── SECTION PRINCIPAL ── */}
       <section ref={sectionRef} id="work" className="relative w-full bg-[#e3e1db] dark:bg-[#2c2c2c] pb-24 transition-colors duration-500">
@@ -63,7 +63,7 @@ export default function Projects() {
             {/* KANJI DESKTOP - Não tem fade (Fica na tela no PC) */}
             <div className="hidden md:flex flex-col items-center gap-[4px] shrink-0">
               <span className="font-mono text-[0.8rem] text-[#c2b180] tracking-[0.2em] opacity-50">「</span>
-              {['仕', '事'].map((c, i) => (
+              {['そ', 'し', 'て'].map((c, i) => (
                 <span key={i} className="font-serif text-[4.5rem] text-[#c2b180] leading-[1.1] drop-shadow-md">{c}</span>
               ))}
               <span className="font-mono text-[0.8rem] text-[#c2b180] tracking-[0.2em] opacity-50">」</span>
@@ -72,7 +72,7 @@ export default function Projects() {
             {/* KANJI MOBILE - TEM FADE (Some junto com os textos no celular) */}
             <motion.div style={{ opacity: textOpacity }} className="flex md:hidden flex-col items-center gap-[4px] shrink-0">
               <span className="font-mono text-[0.8rem] text-[#c2b180] tracking-[0.2em] opacity-50">「</span>
-              {['仕', '事'].map((c, i) => (
+              {['そ', 'し', 'て'].map((c, i) => (
                 <span key={i} className="font-serif text-3xl text-[#c2b180] leading-[1.1] drop-shadow-md">{c}</span>
               ))}
               <span className="font-mono text-[0.8rem] text-[#c2b180] tracking-[0.2em] opacity-50">」</span>

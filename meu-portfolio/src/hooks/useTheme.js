@@ -1,21 +1,19 @@
+// src/hooks/useTheme.js (ou onde você controla o tema)
 import { useState, useEffect } from 'react'
 
 export function useTheme() {
   const [isDark, setIsDark] = useState(true)
 
   useEffect(() => {
-    const saved = localStorage.getItem('fm-theme')
-    if (saved === 'light') { setIsDark(false); document.body.classList.add('light') }
-  }, [])
+    const root = window.document.documentElement
+    if (isDark) {
+      root.classList.add('dark')
+    } else {
+      root.classList.remove('dark')
+    }
+  }, [isDark])
 
-  const toggle = () => {
-    setIsDark(prev => {
-      const next = !prev
-      document.body.classList.toggle('light', !next)
-      localStorage.setItem('fm-theme', next ? 'dark' : 'light')
-      return next
-    })
-  }
+  const toggle = () => setIsDark(!isDark)
 
   return { isDark, toggle }
 }
