@@ -28,7 +28,7 @@ export default function About() {
           <motion.p variants={up(1)} initial="hidden" whileInView="visible" viewport={{ once:true }}
             className="font-serif text-[clamp(2.2rem,4.5vw,4rem)] leading-[1.2] mb-20 max-w-[820px] text-[#2c2c2c] dark:text-[#e3e1db]">
             Uma trajetória moldada por{' '}
-            <em className="text-[#c2b180] not-italic">curiosidade,</em>{' '}
+            <em className="text-[#c2b180] font-cursive ">curiosidade,</em>{' '}
             análise e vontade de transformar dados em impacto.
           </motion.p>
 
