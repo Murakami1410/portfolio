@@ -80,7 +80,7 @@ export default function ScrollBridge() {
           whiteSpace:'nowrap',
         }}
       >
-        ─ FEATURED PROJECTS ─
+       
       </motion.div>
     </div>
   )

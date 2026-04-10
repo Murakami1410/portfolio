@@ -65,7 +65,7 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 0.3 }}
       >
-        <span>[{profile.role || 'DATA SPECIALIST'}]</span>
+        
        
       </motion.div>
 
@@ -81,7 +81,7 @@ export default function Hero() {
               initial={{ x: -150, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1.2, ease: [0.76, 0, 0.24, 1], delay: 0.5 }}
-              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#e3e1db] tracking-tighter"
+              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#D6D3C1] tracking-tighter"
             >F</motion.span>
             
             <motion.span
@@ -89,7 +89,7 @@ export default function Hero() {
               initial={{ x: -50, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1.2, ease: [0.76, 0, 0.24, 1], delay: 0.7 }}
-              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#e3e1db] tracking-tighter opacity-25"
+              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#D6D3C1] tracking-tighter opacity-25"
             >M</motion.span>
           </div>
 
@@ -109,33 +109,33 @@ export default function Hero() {
           </div>
 
           {/* LADO DIREITO: M (no meio) F (na borda) */}
-          <div className="flex-1 flex items-center text-[#e3e1db] justify-between overflow-visible text-right">
+          <div className="flex-1 flex items-center transform rotate-180 text-[#D6D3C1] justify-between overflow-visible text-right">
             <motion.span
               style={tallLetterStyle}
               initial={{ x: 50, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1.2, ease: [0.76, 0, 0.24, 1], delay: 0.7 }}
-              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#e3e1db] tracking-tighter opacity-25"
-            >M</motion.span>
+              className="font-sans font-black text-[18vw]  md:text-[16rem] leading-none text-[#D6D3C1] tracking-tighter opacity-25"
+            >F</motion.span>
             
             <motion.span
               style={tallLetterStyle}
               initial={{ x: 150, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1.2, ease: [0.76, 0, 0.24, 1], delay: 0.5 }}
-              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#e3e1db] tracking-tighter"
-            >F</motion.span>
+              className="font-sans font-black text-[18vw] md:text-[16rem] leading-none text-[#D6D3C1] tracking-tighter"
+            >M</motion.span>
           </div>
         </div>
 
       
         {/* Botões */}
         <div className="flex flex-col md:flex-row items-center gap-10 mt-12 md:mt-16">
-          <a href="/cv.pdf" download className="px-12 py-3 bg-[#c2b180] rounded-full font-mono text-[0.75rem] text-[#050f0b] font-bold uppercase transition-transform hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
-            Download Resume
+          <a href="https://drive.google.com/file/d/1sZBjvL33HGqoN0k7Gfxia47QkiDfq-pv/view" download className="px-12 py-3 bg-[#c2b180] rounded-full font-mono text-[0.75rem] text-[#050f0b] font-bold uppercase transition-transform hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
+            Download CV
           </a>
           <a href="#contact" className="group font-mono text-[0.75rem] tracking-[0.2em] text-[#c2b180] font-bold hover:opacity-70 transition-all border-b-2 border-[#c2b180]/20 pb-1 flex items-center gap-2">
-            LET'S CONNECT <span className="group-hover:translate-x-1.5 transition-transform">→</span>
+            ENTRE EM CONTATO <span className="group-hover:translate-x-1.5 transition-transform">→</span>
           </a>
         </div>
       </div>

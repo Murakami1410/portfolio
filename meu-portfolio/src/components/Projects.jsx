@@ -11,19 +11,47 @@ function ProjectCard({ project, index }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-100px' }}
       transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }}
-      className={`relative w-full md:w-[42%] mb-12 md:mb-24 flex flex-col ${isEven ? 'md:mr-auto' : 'md:ml-auto'}`}
+      // Aumentei um pouco a largura no desktop para o texto espalhar melhor
+      className={`relative w-full md:w-[45%] lg:w-[42%] mb-16 md:mb-24 flex flex-col ${isEven ? 'md:mr-auto' : 'md:ml-auto'}`}
     >
-      <div className="bg-[#c2b180]/10 border border-[#c2b180]/20 rounded-sm p-4 md:p-8 aspect-video flex items-center justify-center relative overflow-hidden">
-        <span className="font-sans font-black text-8xl text-[#c2b180] opacity-20 absolute bottom-4 right-4">{project.id}</span>
-        <svg width="80%" height="60" viewBox="0 0 400 60" className="opacity-40">
+      {/* BOX: No mobile ela agora é mais alta (aspect-[3/4]) para o texto preencher verticalmente */}
+      <div className="bg-[#c2b180]/10 border border-[#c2b180]/20 rounded-sm p-8 md:p-10 lg:p-12 aspect-[3/4] sm:aspect-square md:aspect-video flex flex-col justify-center relative overflow-hidden group hover:border-[#c2b180]/50 transition-colors duration-500">
+        
+        {/* ID de fundo - Agora maior para preencher o vazio */}
+        <span className="font-sans font-black text-[clamp(6rem,20vw,10rem)] text-[#c2b180] opacity-5 absolute -top-4 -left-4 pointer-events-none select-none">
+          {project.id}
+        </span>
+
+        {/* Conteúdo de Texto */}
+        <div className="relative z-10 flex flex-col h-full justify-center">
+          <p className="font-mono text-[clamp(0.7rem,2vw,0.8rem)] tracking-[0.4em] text-[#c2b180] font-bold mb-4 uppercase">
+            {project.category}
+          </p>
+          
+          {/* Título: Bem maior e mais "bold" */}
+          <h3 className="font-sans font-black text-[clamp(1.8rem,5vw,2.5rem)] mb-4 text-[#2c2c2c] dark:text-[#FAF9F6] leading-[1.1] transition-colors duration-500">
+            {project.title}
+          </h3>
+          
+          {/* Descrição: Aumentei o tamanho base (0.95rem) para encher a caixa */}
+          <p className="font-sans text-[clamp(0.95rem,2.5vw,1.1rem)] leading-snug opacity-80 text-[#2c2c2c] dark:text-[#FAF9F6] mb-8 transition-colors duration-500 max-w-full">
+            {project.description}
+          </p>
+
+          <div className="mt-4">
+            <a 
+              href={project.link} 
+              className="inline-block font-mono text-[clamp(0.8rem,2vw,0.9rem)] tracking-[0.2em] text-[#c2b180] font-bold border-b-2 border-[#c2b180]/60 pb-1 hover:border-[#c2b180] transition-all"
+            >
+              DETALHES ↗
+            </a>
+          </div>
+        </div>
+
+        {/* Onda decorativa */}
+        <svg width="100%" height="50" viewBox="0 0 400 60" className="opacity-10 absolute bottom-0 left-0 pointer-events-none">
            <path d="M0,30 Q50,10 100,30 T200,30 T300,30 T400,30" fill="none" stroke="#c2b180" strokeWidth="1.5" />
         </svg>
-      </div>
-      <div className="mt-6">
-        <p className="font-mono text-[0.55rem] tracking-[0.2em] text-[#c2b180] font-bold mb-2 uppercase">{project.category}</p>
-        <h3 className="font-sans font-bold text-xl md:text-3xl mb-4 text-[#2c2c2c] dark:text-[#e3e1db] transition-colors duration-500">{project.title}</h3>
-        <p className="font-sans text-xs leading-relaxed opacity-70 text-[#2c2c2c] dark:text-[#e3e1db] mb-6 transition-colors duration-500">{project.description}</p>
-        <a href={project.link} className="font-mono text-[0.6rem] tracking-[0.2em] text-[#c2b180] font-bold border-b border-[#c2b180]/40 pb-1 hover:text-[#2c2c2c] dark:hover:text-[#e3e1db] transition-all">DETALHES ↗</a>
       </div>
     </motion.article>
   )
@@ -90,12 +118,7 @@ export default function Projects() {
           </div>
         </div>
 
-        <div className="text-center mt-20 relative z-20">
-          <a href="https://github.com/felipemurakami" target="_blank" rel="noreferrer" 
-             className="font-mono text-[0.6rem] tracking-[0.25em] text-[#c2b180] font-bold border-b border-[#c2b180]/40 pb-1 hover:text-[#2c2c2c] dark:hover:text-[#e3e1db] transition-all">
-            REPOSITÓRIO COMPLETO ↗
-          </a>
-        </div>
+       
       </section>
 
       <GoldDivider symbol="◈" />

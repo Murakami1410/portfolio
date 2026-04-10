@@ -3,15 +3,14 @@ import { profile } from '../data/content'
 import GoldDivider from './GoldDivider'
 
 const links = [
-  { label:'EMAIL',     sub: 'seuemail@email.com',    href:`mailto:${profile.email}` },
-  { label:'LINKEDIN', sub: '/in/felipe-murakami',   href: profile.linkedin },
-  { label:'GITHUB',   sub: '/felipemurakami',        href: profile.github },
-  { label:'CURRÍCULO',sub: 'DOWNLOAD PDF',           href:'#' },
+  { label:'EMAIL',     sub: 'felipe.murakami10@gmail.com',    href:`mailto:${profile.email}?subject=Contato via Portfólio` },
+  { label:'LINKEDIN', sub: 'https://www.linkedin.com/in/felipe-murakami-979749286/',   href: profile.linkedin },
+  { label:'CURRÍCULO',sub: 'DOWNLOAD PDF',           href:'https://drive.google.com/file/d/1sZBjvL33HGqoN0k7Gfxia47QkiDfq-pv/view?usp=drive_link' },
 ]
 
 export default function Contact() {
   const words = ['VAMOS','Trabalhar','JUNTOS']
-  const isCursive = [false, true, false] // Mudamos o nome para clareza
+  const isCursive = [false, true, false] 
 
   return (
     <>
@@ -23,7 +22,7 @@ export default function Contact() {
         display:'flex', 
         flexDirection:'column', 
         justifyContent:'space-between',
-        background: 'transparent' // Garante que a textura de fundo apareça
+        background: 'transparent' 
       }}>
 
         <div style={{ maxWidth:1100, margin:'0 auto', width:'100%' }}>
@@ -37,14 +36,14 @@ export default function Contact() {
           {/* Texto grande principal */}
           <div style={{ lineHeight: 0.8, marginBottom:'5rem' }}>
             {words.map((w,i) => (
-              <div key={i} style={{ overflow:'visible' }}> {/* Mudado para visible por causa das caudas da fonte cursiva */}
+              <div key={i} style={{ overflow:'visible' }}> 
                 <motion.p
                   initial={{ opacity: 0, y: 20 }} 
                   whileInView={{ opacity: 1, y: 0 }} 
                   viewport={{ once:true }}
                   transition={{ duration:.9, delay:i*.1, ease:[0.76,0,0.24,1] }}
                   style={{
-                    /* LOGICA DE FONTE: Pinyon Script para 'trabalhar' */
+                    
                     fontFamily: isCursive[i] ? 'Pinyon Script, cursive' : 'Bebas Neue, sans-serif',
                     fontSize: isCursive[i] ? 'clamp(4rem, 12vw, 11rem)' : 'clamp(5rem, 14vw, 13rem)',
                     color: isCursive[i] ? '#c2b180' : 'inherit',

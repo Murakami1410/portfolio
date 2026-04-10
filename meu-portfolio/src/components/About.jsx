@@ -70,23 +70,18 @@ export default function About() {
           {/* Timeline */}
           {[
             {
-              period: '2024 — Atual',
-              title:  'Projetos Pessoais de Dados',
-              desc:   'Desenvolvimento de dashboards em Power BI, análises exploratórias com Python e Pandas, e automações com SQL. Foco em casos reais de negócio para construir portfólio sólido.',
-              tags:   ['Power BI','Python','SQL'],
+              period: '2024 — 2026',
+              title:  'Freelancer Desenvolvedor de Software JR',
+              desc:   'Desenvolvimento de Softwares e Sites para empresas nacionais e internacionais',
+              tags:   ['Power BI','Python','SQL', 'JavaScript' , 'UX'],
             },
             {
-              period: '2023',
-              title:  'Formação em SQL & BI',
-              desc:   'Aprofundamento em SQL (joins, subqueries, window functions), Power BI (DAX, modelagem estrela) e Excel avançado (tabelas dinâmicas, Power Query). Projetos de análise de vendas e financeiro.',
-              tags:   ['SQL','Power BI','Excel'],
+              period: '2023 - 2026',
+              title:  'Formação em Sistema de Informação',
+              desc:   'Bacharelado voltado para a criação e administração de soluções digitais, integrando programação, análise de sistemas e gestão tecnológica para otimizar a performance e a inovação no ambiente corporativo..',
+              tags:   ['SQL','Power BI','Excel', 'Dev'],
             },
-            {
-              period: '2022',
-              title:  'Início da Graduação + Fundamentos',
-              desc:   'Início do curso de Análise e Desenvolvimento de Sistemas. Primeiros contatos com banco de dados relacional, lógica de programação e Python. Projetos introdutórios de análise de dados.',
-              tags:   ['Python','PostgreSQL','Lógica'],
-            },
+           
           ].map((item,i) => (
             <motion.div key={i}
               className="grid grid-cols-1 md:grid-cols-[140px,1fr] gap-8 py-10 border-b border-[#c2b180]/10 transition-colors"

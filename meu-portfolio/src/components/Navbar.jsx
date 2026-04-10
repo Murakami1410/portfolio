@@ -42,7 +42,7 @@ export default function Navbar() {
       }}
     >
       <a href="#hero" style={{ fontFamily: 'Bebas Neue,sans-serif', fontSize: '1.35rem', letterSpacing: '.08em', color: '#fff' }}>
-        FM
+        F M
       </a>
 
       <ul style={{ display: 'flex', gap: '2.5rem', listStyle: 'none' }}>
